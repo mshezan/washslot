@@ -1,30 +1,48 @@
-# WashSlot
+# Hostel Registration System
 
-WashSlot is a dark, minimal hostel washing-machine reservation app built with Next.js, Tailwind, and Supabase.
+A modern web-based hostel management and registration system designed to streamline the hostel allocation process for students while providing an efficient platform for managing hostel-related information.
 
 ## Features
-- Live slot availability and reservation flow
-- Login and registration experience
-- Current and past reservation views
-- Demo mode that runs locally without Supabase credentials
 
-## Local setup
-1. Copy `.env.local.example` to `.env.local`.
-2. Fill in your Supabase project URL and anon key if you want to connect to a real backend.
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Run the app:
-   ```bash
-   npm run dev
-   ```
-5. Open http://localhost:3000.
+- Student registration
+- Hostel selection and allocation
+- Real-time room availability
+- Registration validation
+- Student profile management
+- Responsive and user-friendly interface
+- Admin management dashboard (if implemented)
 
-## Testing
-- Demo login: `test@washslot.com` / `password123`
+## Technologies Used
 
-## Supabase notes
-- Create a Supabase project and run the SQL schema from the project brief.
-- Enable row-level security for `profiles` and `reservations`.
-- Add the required env vars to `.env.local`.
+- HTML
+- CSS
+- JavaScript
+- React
+- Supabase
+- node.js
+
+## How It Works
+
+1. Students register and log into the system.
+2. Students browse available hostels and available rooms.
+3. Registration requests are validated and processed.
+4. Hostel administrators can manage student registrations and room allocations.
+
+## Validation
+
+The system validates:
+
+- Required registration fields
+- Student information
+- Room availability
+- Duplicate registrations (if implemented)
+
+## Future Improvements
+
+- IoT integration for hostel washing machines to display real-time machine status (Available, Running, or Offline), allowing students to check machine availability remotely.
+- QR code-based room verification for quick and secure room identification during hostel inspections and student check-ins.
+
+## License
+
+This project is intended for educational purposes.
+```
